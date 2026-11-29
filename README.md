@@ -11,7 +11,7 @@ An educational machine learning web application for exploring physicochemical fe
 - Dataset exploration and interactive charts
 - SQLite database for source records and prediction history
 - Model evaluation using MAE and R²
-- CSV export of prediction history
+- CSV export of prediction history 
 
 ## Tech stack
 
