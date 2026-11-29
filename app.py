@@ -4,7 +4,7 @@ import plotly.express as px
 
 from database import (
     init_db,
-    save_prediction,
+    save_prediction, 
     get_prediction_history,
     get_dataset_summary,
 )
